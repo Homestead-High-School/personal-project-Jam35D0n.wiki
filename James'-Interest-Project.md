@@ -1,0 +1,3 @@
+Day 1: Finished up Grammar Solver with help from Mr. P
+Day 2: Downloaded GoDot and created my first project
+Day 3: Imported a tile map from https://kenney.nl/assets/platformer-pack-industrial into GoDot and watched ...
