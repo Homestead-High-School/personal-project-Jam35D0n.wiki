@@ -3,12 +3,15 @@ Welcome to James' Interest Project!
 ## Table Of Contents
 | Week |  Title |
 |-----|--------|
-|  0  | [Table Of Contents]()  |
-|  1  |  [Getting Words & Understanding Parsing]()  |
-|  2 ~ 5  |  [Board GUI Structure]()  |
+|  1  | [Table Of Contents]()  |
+|  2  |  [Getting Words & Understanding Parsing]()  |
+|  3  |  [Board GUI Structure]()  |
 
 | Day |  Summary |
 |-----|--------|
-|  0  | [Finished Grammar Solver]  |
-|  1  |  [Downloaded GoDot and created a project in it]()  |
-|  2  |  [Board GUI Structure]()  |
+|  1  |  Finished Grammar Solver  |
+|  2  |  Downloaded GoDot and created a project in it  |
+|  3  |  Imported a tile map into GoDot and started to work on creating a test map  |
+|  4  |  Worked on creating the player movement code  |
+|  5  |  D  |
+|  6  |  I  |
