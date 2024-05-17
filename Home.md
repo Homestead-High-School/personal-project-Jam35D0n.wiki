@@ -1,11 +1,11 @@
 # Welcome to James' Interest Project!
 
 ## Table Of Contents
-| Week |  Title |
+| Week |  Links |
 |-----|--------|
 |  1  |  [Week 1 Notes](https://github.com/Homestead-High-School/personal-project-Jam35D0n/wiki/Weekly-Summary)  |
-|  2  |  [Getting Words & Understanding Parsing]()  |
-|  3  |  [Board GUI Structure]()  |
+|  2  |  [Week 2 Notes]()  |
+|  3  |  [Week 3 Notes]()  |
 
 | Day |  Summary |
 |-----|--------|
