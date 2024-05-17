@@ -11,7 +11,7 @@ Welcome to James' Interest Project!
 |-----|--------|
 |  1  |  Finished Grammar Solver  |
 |  2  |  Downloaded GoDot and created a project in it  |
-|  3  |  Imported a tile map into GoDot and started to work on creating a test map  |
+|  3  |  Imported a tile map into GoDot and started to work on creating a small test map  |
 |  4  |  Worked on creating the player movement code  |
-|  5  |  D  |
+|  5  |  Finished the basic movements for the player  |
 |  6  |  I  |
