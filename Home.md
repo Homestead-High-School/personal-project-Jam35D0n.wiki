@@ -1,4 +1,4 @@
-Welcome to James' Interest Project!
+### Welcome to James' Interest Project!
 
 ## Table Of Contents
 | Week |  Title |
