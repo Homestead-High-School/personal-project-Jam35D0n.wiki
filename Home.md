@@ -14,4 +14,4 @@
 |  3  |  Imported a tile map into GoDot and started to work on creating a small test map  |
 |  4  |  Worked on creating the player movement code  |
 |  5  |  Finished the basic movements for the player  |
-|  6  |  I  |
+|  6  |  I worked on making a better map for play testing  |
