@@ -15,3 +15,11 @@
 |  4  |  Worked on creating the player movement code  |
 |  5  |  Finished the basic movements for the player  |
 |  6  |  I worked on making a better map for play testing  |
+|  7  |  D  |
+|  8  |  I  |
+|  9  |  Map test day  |
+|  10  |  Gone for senior skip day  |
+|  11  |  Fully created the test map for the game  |
+|  12  |  Started working on the obstacle for the player to avoid  |
+|  13  |  I  |
+|  14  |  w  |
