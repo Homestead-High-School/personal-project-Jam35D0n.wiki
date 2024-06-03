@@ -7,6 +7,7 @@
 |  2  |  [Week 2 Notes](https://github.com/Homestead-High-School/personal-project-Jam35D0n/wiki/Week-2-summary)  |
 |  3  |  [Week 3 Notes](https://github.com/Homestead-High-School/personal-project-Jam35D0n/wiki/Week-3-summary)  |
 
+## Daily Summary
 | Day |  Summary |
 |-----|--------|
 |  1  |  Finished Grammar Solver  |
