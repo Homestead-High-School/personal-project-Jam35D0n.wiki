@@ -4,7 +4,7 @@
 | Week |  Links |
 |-----|--------|
 |  1  |  [Week 1 Notes](https://github.com/Homestead-High-School/personal-project-Jam35D0n/wiki/Week-1-summary)  |
-|  2  |  [Week 2 Notes](https://github.com/Homestead-High-School/personal-project-Jam35D0n.wiki.git)  |
+|  2  |  [Week 2 Notes](https://github.com/Homestead-High-School/personal-project-Jam35D0n/wiki/Week-2-Summary)  |
 |  3  |  [Week 3 Notes]()  |
 
 | Day |  Summary |
