@@ -22,4 +22,4 @@
 |  11  |  Fully created the test map for the game  |
 |  12  |  Started working on the obstacle for the player to avoid  |
 |  13  |  Worked on the goal and more of the saw  |
-|  14  |  w  |
+|  14  |  worked on goal and presentation  |
